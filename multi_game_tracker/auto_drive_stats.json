@@ -1,0 +1,11 @@
+{
+  "km_driven": 3.1,
+  "obstacles_avoided": 4,
+  "crashes": 0,
+  "max_speed_kmh": 173,
+  "fuel_collected": 0,
+  "levels_cleared": 0,
+  "near_misses": 1,
+  "total_races": 0,
+  "play_time_min": 1
+}
